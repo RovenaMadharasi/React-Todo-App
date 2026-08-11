@@ -1,27 +1,31 @@
 # React Todo App
 
-A simple and responsive **Todo application built with React and Vite**. The app helps users manage their daily tasks by allowing them to add, edit, mark tasks as completed, and delete tasks. This project demonstrates the use of React components, props, and state management in a clean and beginner-friendly way.
+A simple and responsive **Todo application built with React and Vite** that allows users to create, edit, delete, and manage daily tasks. This project demonstrates the fundamentals of React, including component-based architecture, state management, props, and event handling.
+
+## Live Demo
+
+**Vercel:** https://react-todo-app-lyart-seven.vercel.app/
 
 ## Features
 
 * Add new tasks
 * Edit existing tasks
-* Mark tasks as completed or pending
 * Delete tasks
-* Responsive layout
-* Component-based React architecture
+* Mark tasks as completed
+* Filter tasks by **All / Active / Completed**
+* Clean and responsive user interface
 
 ## Tech Stack
 
-* React
-* Vite
-* JavaScript (ES6+)
-* CSS3
+* **React**
+* **Vite**
+* **JavaScript (ES6+)**
+* **CSS3**
 
 ## Project Structure
 
 ```text
-TODO-APP/
+todo-app/
 ├── public/
 ├── src/
 │   ├── assets/
@@ -29,47 +33,65 @@ TODO-APP/
 │   │   ├── Header.jsx
 │   │   ├── Main.jsx
 │   │   └── TodoCard.jsx
-│   ├── App.jsx
 │   ├── App.css
+│   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
+├── .gitignore
+├── eslint.config.js
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── vite.config.js
 └── README.md
 ```
 
-## Getting Started
+## Installation
 
-### Prerequisites
-
-* Node.js installed
-* npm
-
-### Installation
+Clone the repository:
 
 ```bash
 git clone https://github.com/your-username/todo-app.git
+```
+
+Navigate to the project directory:
+
+```bash
 cd todo-app
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-The application will run locally using the Vite development server.
+Open the local URL displayed in the terminal (usually `http://localhost:5173`).
 
-## React Concepts Used
+## Build for Production
 
-* Functional Components
-* useState Hook
-* Props
-* Event Handling
-* Conditional Rendering
-* Rendering Lists with map()
+```bash
+npm run build
+```
 
-## Future Enhancements
+## Learning Objectives
 
-* Local storage support
-* Task filtering (All / Active / Completed)
-* Due dates and priorities
-* Dark mode
-* Search functionality
+This project was created to practice:
+
+* React functional components
+* JSX
+* Props and component communication
+* State management with `useState`
+* Event handling
+* Conditional rendering
+* Basic CRUD operations in React
+
+## About
+
+This project is a beginner-friendly React application that demonstrates how a simple task management interface can be built using reusable components and React state management. It serves as a foundational project for learning modern React development with Vite.
